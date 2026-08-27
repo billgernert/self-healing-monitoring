@@ -1,0 +1,8 @@
+{
+  "error": "agent connection failed",
+  "host": "example-linux-host",
+  "maintenance_suppressed": false,
+  "managed": true,
+  "operating_system": "linux",
+  "reachable": true
+}
